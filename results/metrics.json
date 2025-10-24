@@ -1,0 +1,22 @@
+{
+    "framework": "PyTorch",
+    "device": "privateuseone:0",
+    "dataset": "FruQ-DB",
+    "accuracy": 0.4065544729849424,
+    "precision": 1.0,
+    "recall": 0.4065544729849424,
+    "f1_score": 0.5780856423173804,
+    "macro_auc": NaN,
+    "auc_per_class": {
+        "Fresh": NaN,
+        "Mild": NaN,
+        "Rotten": NaN
+    },
+    "num_classes": 3,
+    "class_names": [
+        "Fresh",
+        "Mild",
+        "Rotten"
+    ],
+    "timestamp": "2025-10-24 19:59:38"
+}
