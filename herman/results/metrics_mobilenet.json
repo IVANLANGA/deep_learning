@@ -1,0 +1,17 @@
+{
+    "model": "MobileNetV2",
+    "accuracy": 0.9983991462113126,
+    "precision": 0.9984012313277185,
+    "recall": 0.9983991462113126,
+    "f1_score": 0.9983997268511939,
+    "macro_auc": 0.9999651199555156,
+    "auc_per_class": {
+        "Fresh": 0.9999239666037929,
+        "Mild": 0.9999725489142799,
+        "Rotten": 0.999998844348474
+    },
+    "gpu": "NVIDIA GeForce GTX 1080 Ti",
+    "parameters": "3.5M",
+    "batch_size": 192,
+    "timestamp": "2025-10-25 02:46:34"
+}
